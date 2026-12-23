@@ -1,0 +1,15 @@
+{% extends "header.html" %}
+{% block main %}
+<section style="max-width:640px;margin:60px auto;padding:24px;line-height:1.7">
+<h1 style="font-size:24px;font-weight:bold">Verify your email address</h1>
+{% if local_mail_path %}
+<p>This development site saves email on this computer. No message goes to your online inbox.</p>
+<p>Open this folder in File Explorer:</p>
+<code style="overflow-wrap:anywhere">{{ local_mail_path }}</code>
+<p>Open the newest .log file for your address with Notepad. Copy the complete confirmation link into your browser and click Confirm.</p>
+{% else %}
+<p>Check your inbox and spam folder for the confirmation link.</p>
+{% endif %}
+<p>If you need a new link, wait a minute and <a style="text-decoration:underline" href="{% url 'account_login' %}">sign in again</a>.</p>
+</section>
+{% endblock %}

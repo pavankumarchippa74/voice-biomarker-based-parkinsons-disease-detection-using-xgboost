@@ -1,4 +1,4 @@
-# Parkinson’s Detection System
+# Voice Biomarker Based Parkinson's Disease Detection Using XGBoost
 
 Django educational project for uploading voice samples, recording audio in a browser and exploring model results. It includes account verification, history and PDF reports. The predictions are experimental and have not been clinically validated. Do not use them for diagnosis or treatment.
 

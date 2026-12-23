@@ -1,0 +1,39 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7f6;color:#132e30;font:16px/1.5 system-ui,sans-serif}
+header,main{width:min(1080px,91%);margin:auto}
+header,strong,nav,.pair,.scale{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{height:82px;border-bottom:1px solid #d9e3df}
+strong{font-size:21px;letter-spacing:-.7px}
+a,.link{color:#16685d;text-decoration:none;font-size:14px;font-weight:650}
+a:hover,.link:hover{text-decoration:underline}
+main{padding:48px 0 70px}
+.eyebrow{font:700 12px monospace;letter-spacing:1.5px;color:#197366}
+h1{font-size:clamp(34px,5vw,60px);line-height:1.05;letter-spacing:-.055em;margin:16px 0}
+p,#name{font-size:14px;color:#506768;overflow-wrap:anywhere}
+.intro{max-width:635px;font-size:17px;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:1.55fr 1fr;gap:22px;align-items:start}
+section,aside{border:1px solid #dbe4e1;border-radius:20px;padding:clamp(16px,3vw,30px);background:white;min-width:0;box-shadow:0 5px 15px #12382805}
+aside{background:#e7f1ed}
+aside p{line-height:1.65}
+h2{letter-spacing:-1px;font-size:28px;margin:18px 0 8px}
+nav{justify-content:start;border-bottom:1px solid #dbe4e1;gap:20px}
+button,input{font:inherit;border:1px solid #c7d5d1;border-radius:10px;background:white;color:inherit;padding:12px;font-size:14px}
+button,summary{font-weight:650;cursor:pointer}
+button:hover{border-color:#197366}
+button:disabled{opacity:.55;cursor:default}
+nav button,.link{border:none;border-radius:0;background:none;padding:0 0 12px}
+nav button{color:#577071;border-bottom:3px solid transparent}
+nav button[aria-pressed=true]{color:#176a5d;border-color:#197366}
+canvas{display:block;width:100%;border-radius:12px;background:#112e32;margin:22px 0 12px}
+audio,progress,input{width:100%;accent-color:#197366}
+.pair{margin-top:18px}
+.pair button{flex:1}
+.primary{width:100%;background:#146d60;color:white;border:0;padding:15px}
+.primary:hover{background:#09584e}
+hr{border:0;border-top:1px solid #c5dad2;margin:24px 0}
+#status{color:#a23e20;margin:8px 0}
+#inputs,dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;font-size:13px}
+dd{margin:0;text-align:right}
+label{overflow-wrap:anywhere}
+.scale{font-size:12px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}main{padding:28px 0}header{height:66px}nav button{font-size:13px}}

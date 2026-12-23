@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; media-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Voice Biomarkers | Parkinson’s Disease Detection Using XGBoost</title>
+<link href="style.css" rel="stylesheet">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header><strong><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#197366"/><path d="M7 16v3m5-9v14m5-18v22m5-16v10m5-8v5" stroke="white" stroke-width="2.5" stroke-linecap="round"/></svg>Voice Lab</strong><a href="https://github.com/pavankumarchippa74/voice-biomarker-based-parkinsons-disease-detection-using-xgboost">View on GitHub ↗</a></header>
+<main>
+<div class="eyebrow">XGBOOST &nbsp; / &nbsp; INTERACTIVE DEMO</div>
+<h1>Voice biomarkers for<br> Parkinson’s detection</h1>
+<p class="intro">Explore how two experimental models respond to sound and voice measurements. Audio stays on your device.</p>
+<div class="grid">
+<section>
+<nav><button id="voice" aria-pressed="true">Audio sample</button><button id="numbers" aria-pressed="false">Voice measurements</button></nav>
+<div id="clip">
+<canvas id="wave" width="1080" height="250" aria-label="Audio waveform"></canvas>
+<div id="name">Choose a file or record up to 30 seconds.</div>
+<audio controls hidden></audio>
+<div class="pair"><button id="upload">↑ &nbsp; Choose audio</button><button id="record">● &nbsp; Record</button></div>
+<input type="file" id="file" accept="audio/*" hidden>
+<p>WAV, MP3 or browser-supported audio · 10 MB max</p>
+<button class="link" id="sample">Try a synthetic sound sample →</button>
+</div>
+<form id="fields" hidden><p>Enter all 22 values in the model’s input units.</p><div id="inputs"></div></form>
+<p id="status" role="status"></p>
+<button class="primary" id="run" disabled>Analyze sample &nbsp; →</button>
+</section>
+<aside>
+<div class="eyebrow">MODEL OUTPUT</div>
+<h2 id="score">Ready to explore</h2>
+<div id="meter" hidden><progress max="1" value="0"></progress><div class="scale"><span>0</span><span>1</span></div></div>
+<p id="description">Analyze a sample to view the raw XGBoost score and the measurements used.</p>
+<details hidden><summary>View measurements</summary><dl></dl></details>
+<hr>
+<b>For education only</b>
+<p>This model has not been clinically validated. Its score is neither a diagnosis nor a personal risk estimate. Do not use it to make medical decisions.</p>
+<button id="reset" class="link">Reset session</button>
+</aside></div>
+</main></body></html>
